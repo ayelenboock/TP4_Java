@@ -82,7 +82,7 @@ public abstract class Envio {
     }
 
     // La sucursal recibe el envio, valida que tenga sentido y avisa a sus paquetes
-    public void recibir(Sucursal sucursal) {
+    void recibir(Sucursal sucursal) {
         if (sucursal == null) {
             throw new IllegalArgumentException("Hay que indicar que sucursal recibe el envio.");
         }
@@ -103,7 +103,7 @@ public abstract class Envio {
     }
 
     // Despachar el envio sale de la sucursal Y sus paquetes quedan en viaje 
-    public void despachar(Sucursal sucursal) {
+    void despachar(Sucursal sucursal) {
         if (estaEntregado()) {
             throw new IllegalStateException("No se puede despachar el envio " + codigoSeguimiento + " porque ya fue entregado.");
         }
